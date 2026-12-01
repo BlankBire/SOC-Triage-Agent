@@ -2,6 +2,7 @@ from datetime import datetime
 
 from .db import get_connection
 from .alert_context import get_alert
+from .alert_snapshot import get_alert_snapshot
 
 
 VALID_MODES = {
@@ -29,6 +30,59 @@ def get_flow_context(
 
     alert = alert_result["data"]
     flow_id = alert["flow_id"]
+
+    if mode == "as_of_alert":
+
+        snapshot = get_alert_snapshot(alert_id)
+
+        if snapshot is not None:
+
+            alert_time = datetime.fromisoformat(
+                alert["timestamp"]
+            )
+
+            start = datetime.fromisoformat(
+                snapshot["start_time"]
+            )
+
+            return {
+                "status": "success",
+                "alert_id": alert_id,
+                "mode": mode,
+                "data": {
+                    "flow_id": flow_id,
+
+                    "start_time":
+                        snapshot["start_time"],
+
+                    "src_ip": alert["src_ip"],
+                    "src_port": alert["src_port"],
+                    "dest_ip": alert["dest_ip"],
+                    "dest_port": alert["dest_port"],
+                    "protocol": alert["protocol"],
+
+                    "elapsed_seconds": round(
+                        (alert_time - start).total_seconds(),
+                        6
+                    ),
+
+                    "context_source": "alert_snapshot",
+
+                    "snapshot": {
+                        "pkts_toserver":
+                            snapshot["pkts_toserver"],
+
+                        "pkts_toclient":
+                            snapshot["pkts_toclient"],
+
+                        "bytes_toserver":
+                            snapshot["bytes_toserver"],
+
+                        "bytes_toclient":
+                            snapshot["bytes_toclient"]
+                    }
+                }
+            }
 
     if flow_id is None:
         return {
@@ -135,7 +189,9 @@ def get_flow_context(
             "elapsed_seconds": round(
                 (alert_time - start).total_seconds(),
                 6
-            )
+            ),
+            "context_source": "flow_record_fallback",
+            "snapshot": None
         }
 
     return {

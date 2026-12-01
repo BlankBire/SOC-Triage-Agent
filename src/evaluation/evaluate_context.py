@@ -20,7 +20,7 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 DATA_DIR = ROOT_DIR / "data/ground_truth"
 
 INPUT_PATH = DATA_DIR / "pilot_annotation.csv"
-OUTPUT_PATH = DATA_DIR / "pilot_context.json"
+OUTPUT_PATH = DATA_DIR / "pilot_context_v1.json"
 
 
 TOOLS = {
@@ -70,6 +70,29 @@ def validate_temporal_context(context):
             violations.append(
                 "Retrospective flow fields exposed"
             )
+
+        snapshot = flow.get("snapshot")
+
+        if snapshot is not None:
+
+            if flow.get("context_source") != "alert_snapshot":
+                violations.append(
+                    "Invalid snapshot provenance"
+                )
+
+            for field in (
+                "pkts_toserver",
+                "pkts_toclient",
+                "bytes_toserver",
+                "bytes_toclient"
+            ):
+
+                value = snapshot.get(field)
+
+                if type(value) is not int or value < 0:
+                    violations.append(
+                        f"Invalid snapshot counter: {field}"
+                    )
 
     related = context["related_alerts"].get("data")
 

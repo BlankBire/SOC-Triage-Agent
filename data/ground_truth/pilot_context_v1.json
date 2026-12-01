@@ -1,0 +1,1856 @@
+[
+    {
+        "alert_id": 707018,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 707018,
+                "data": {
+                    "alert_id": 707018,
+                    "flow_id": 2149179753377271,
+                    "timestamp": "2017-07-06T12:31:28.725830+0000",
+                    "src_ip": "192.168.10.15",
+                    "src_port": 51250,
+                    "dest_ip": "23.195.254.99",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 707018,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 2149179753377271,
+                    "start_time": "2017-07-06T12:31:27.828074+0000",
+                    "src_ip": "192.168.10.15",
+                    "src_port": 51250,
+                    "dest_ip": "23.195.254.99",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.897756,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 1,
+                        "bytes_toserver": 1713,
+                        "bytes_toclient": 66
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 707018,
+                "data": {
+                    "flow_id": 2149179753377271,
+                    "cutoff_timestamp": "2017-07-06T12:31:28.725830+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 707018,
+                "data": {
+                    "flow_id": 2149179753377271,
+                    "cutoff_timestamp": "2017-07-06T12:31:28.725830+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1190541,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1190541,
+                "data": {
+                    "alert_id": 1190541,
+                    "flow_id": 2218524788946427,
+                    "timestamp": "2017-07-06T17:54:07.898114+0000",
+                    "src_ip": "192.168.10.9",
+                    "src_port": 7756,
+                    "dest_ip": "60.199.243.52",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2032987,
+                    "signature": "ET INFO HTTP Request to a *.tw domain",
+                    "severity": 2,
+                    "category": "Potentially Bad Traffic"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1190541,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 2218524788946427,
+                    "start_time": "2017-07-06T17:54:07.451004+0000",
+                    "src_ip": "192.168.10.9",
+                    "src_port": 7756,
+                    "dest_ip": "60.199.243.52",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.44711,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 4,
+                        "pkts_toclient": 3,
+                        "bytes_toserver": 493,
+                        "bytes_toclient": 3094
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1190541,
+                "data": {
+                    "flow_id": 2218524788946427,
+                    "cutoff_timestamp": "2017-07-06T17:54:07.898114+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1190541,
+                "data": {
+                    "flow_id": 2218524788946427,
+                    "cutoff_timestamp": "2017-07-06T17:54:07.898114+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 834455,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 834455,
+                "data": {
+                    "alert_id": 834455,
+                    "flow_id": 71922031608291,
+                    "timestamp": "2017-07-06T13:16:17.903622+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 52318,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 834455,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 71922031608291,
+                    "start_time": "2017-07-06T13:16:16.999785+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 52318,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.903837,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 3,
+                        "bytes_toserver": 564,
+                        "bytes_toclient": 1913
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 834455,
+                "data": {
+                    "flow_id": 71922031608291,
+                    "cutoff_timestamp": "2017-07-06T13:16:17.903622+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 834455,
+                "data": {
+                    "flow_id": 71922031608291,
+                    "cutoff_timestamp": "2017-07-06T13:16:17.903622+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 861109,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 861109,
+                "data": {
+                    "alert_id": 861109,
+                    "flow_id": 988395059219640,
+                    "timestamp": "2017-07-06T13:41:07.301106+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36204,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 861109,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 988395059219640,
+                    "start_time": "2017-07-06T13:41:07.295664+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36204,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.005442,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 3,
+                        "bytes_toserver": 805,
+                        "bytes_toclient": 2227
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 861109,
+                "data": {
+                    "flow_id": 988395059219640,
+                    "cutoff_timestamp": "2017-07-06T13:41:07.301106+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 861109,
+                "data": {
+                    "flow_id": 988395059219640,
+                    "cutoff_timestamp": "2017-07-06T13:41:07.301106+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 861583,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 861583,
+                "data": {
+                    "alert_id": 861583,
+                    "flow_id": 1765799347003640,
+                    "timestamp": "2017-07-06T13:41:34.350114+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36208,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 861583,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1765799347003640,
+                    "start_time": "2017-07-06T13:41:34.345596+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36208,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.004518,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 3,
+                        "bytes_toserver": 742,
+                        "bytes_toclient": 2046
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 861583,
+                "data": {
+                    "flow_id": 1765799347003640,
+                    "cutoff_timestamp": "2017-07-06T13:41:34.350114+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 861583,
+                "data": {
+                    "flow_id": 1765799347003640,
+                    "cutoff_timestamp": "2017-07-06T13:41:34.350114+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 700740,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 700740,
+                "data": {
+                    "alert_id": 700740,
+                    "flow_id": 1348748683677131,
+                    "timestamp": "2017-07-06T12:21:57.022334+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 44884,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 700740,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1348748683677131,
+                    "start_time": "2017-07-06T12:21:56.969390+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 44884,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.052944,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 7,
+                        "pkts_toclient": 7,
+                        "bytes_toserver": 1874,
+                        "bytes_toclient": 12231
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 700740,
+                "data": {
+                    "flow_id": 1348748683677131,
+                    "cutoff_timestamp": "2017-07-06T12:21:57.022334+0000",
+                    "total_related_alerts": 1,
+                    "unique_signatures": 1,
+                    "returned_groups": 1,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T12:21:57.022216+0000",
+                            "last_seen": "2017-07-06T12:21:57.022216+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 700740,
+                "data": {
+                    "flow_id": 1348748683677131,
+                    "cutoff_timestamp": "2017-07-06T12:21:57.022334+0000",
+                    "http": {
+                        "total_events": 3,
+                        "returned_events": 3,
+                        "omitted_events": 0,
+                        "events": [
+                            {
+                                "timestamp": "2017-07-06T12:21:57.022041+0000",
+                                "hostname": "205.174.165.68",
+                                "http_method": "GET",
+                                "status": 200,
+                                "protocol": "HTTP/1.1",
+                                "content_type": "text/css",
+                                "length": 406
+                            },
+                            {
+                                "timestamp": "2017-07-06T12:21:57.020710+0000",
+                                "hostname": "205.174.165.68",
+                                "http_method": "GET",
+                                "status": 200,
+                                "protocol": "HTTP/1.1",
+                                "content_type": "text/html",
+                                "length": 700
+                            },
+                            {
+                                "timestamp": "2017-07-06T12:21:56.972527+0000",
+                                "hostname": "205.174.165.68",
+                                "http_method": "GET",
+                                "status": 302,
+                                "protocol": "HTTP/1.1",
+                                "content_type": "text/html",
+                                "length": 0
+                            }
+                        ]
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": true
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1227360,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1227360,
+                "data": {
+                    "alert_id": 1227360,
+                    "flow_id": 646104370052658,
+                    "timestamp": "2017-07-06T18:13:54.880120+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 1542,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2024364,
+                    "signature": "ET SCAN Possible Nmap User-Agent Observed",
+                    "severity": 1,
+                    "category": "Web Application Attack"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1227360,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 646104370052658,
+                    "start_time": "2017-07-06T18:13:54.674720+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 1542,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.2054,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 7,
+                        "pkts_toclient": 8,
+                        "bytes_toserver": 734,
+                        "bytes_toclient": 1406
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1227360,
+                "data": {
+                    "flow_id": 646104370052658,
+                    "cutoff_timestamp": "2017-07-06T18:13:54.880120+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1227360,
+                "data": {
+                    "flow_id": 646104370052658,
+                    "cutoff_timestamp": "2017-07-06T18:13:54.880120+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 847428,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 847428,
+                "data": {
+                    "alert_id": 847428,
+                    "flow_id": 1988077579988740,
+                    "timestamp": "2017-07-06T13:29:57.146540+0000",
+                    "src_ip": "172.16.0.1",
+                    "src_port": 60464,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2210020,
+                    "signature": "SURICATA STREAM ESTABLISHED packet out of window",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 847428,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1988077579988740,
+                    "start_time": "2017-07-06T13:29:03.331813+0000",
+                    "src_ip": "172.16.0.1",
+                    "src_port": 60464,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 53.814727,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 160,
+                        "pkts_toclient": 81,
+                        "bytes_toserver": 48703,
+                        "bytes_toclient": 148984
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 847428,
+                "data": {
+                    "flow_id": 1988077579988740,
+                    "cutoff_timestamp": "2017-07-06T13:29:57.146540+0000",
+                    "total_related_alerts": 110,
+                    "unique_signatures": 2,
+                    "returned_groups": 2,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 79,
+                            "first_seen": "2017-07-06T13:29:06.917362+0000",
+                            "last_seen": "2017-07-06T13:29:57.145823+0000"
+                        },
+                        {
+                            "signature_id": 2210020,
+                            "signature": "SURICATA STREAM ESTABLISHED packet out of window",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 31,
+                            "first_seen": "2017-07-06T13:29:47.099304+0000",
+                            "last_seen": "2017-07-06T13:29:57.142846+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 847428,
+                "data": {
+                    "flow_id": 1988077579988740,
+                    "cutoff_timestamp": "2017-07-06T13:29:57.146540+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 833693,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 833693,
+                "data": {
+                    "alert_id": 833693,
+                    "flow_id": 197568602767371,
+                    "timestamp": "2017-07-06T13:14:00.492542+0000",
+                    "src_ip": "192.168.10.51",
+                    "src_port": 48482,
+                    "dest_ip": "60.199.243.54",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2032987,
+                    "signature": "ET INFO HTTP Request to a *.tw domain",
+                    "severity": 2,
+                    "category": "Potentially Bad Traffic"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 833693,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 197568602767371,
+                    "start_time": "2017-07-06T13:14:00.046000+0000",
+                    "src_ip": "192.168.10.51",
+                    "src_port": 48482,
+                    "dest_ip": "60.199.243.54",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.446542,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 4,
+                        "pkts_toclient": 2,
+                        "bytes_toserver": 535,
+                        "bytes_toclient": 247
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 833693,
+                "data": {
+                    "flow_id": 197568602767371,
+                    "cutoff_timestamp": "2017-07-06T13:14:00.492542+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 833693,
+                "data": {
+                    "flow_id": 197568602767371,
+                    "cutoff_timestamp": "2017-07-06T13:14:00.492542+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1190557,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1190557,
+                "data": {
+                    "alert_id": 1190557,
+                    "flow_id": 2066986641734468,
+                    "timestamp": "2017-07-06T17:54:07.992618+0000",
+                    "src_ip": "192.168.10.9",
+                    "src_port": 7774,
+                    "dest_ip": "60.199.243.56",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2032987,
+                    "signature": "ET INFO HTTP Request to a *.tw domain",
+                    "severity": 2,
+                    "category": "Potentially Bad Traffic"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1190557,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 2066986641734468,
+                    "start_time": "2017-07-06T17:54:07.546793+0000",
+                    "src_ip": "192.168.10.9",
+                    "src_port": 7774,
+                    "dest_ip": "60.199.243.56",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.445825,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 4,
+                        "pkts_toclient": 2,
+                        "bytes_toserver": 492,
+                        "bytes_toclient": 247
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1190557,
+                "data": {
+                    "flow_id": 2066986641734468,
+                    "cutoff_timestamp": "2017-07-06T17:54:07.992618+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1190557,
+                "data": {
+                    "flow_id": 2066986641734468,
+                    "cutoff_timestamp": "2017-07-06T17:54:07.992618+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 893258,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 893258,
+                "data": {
+                    "alert_id": 893258,
+                    "flow_id": 148855102143496,
+                    "timestamp": "2017-07-06T14:35:52.231714+0000",
+                    "src_ip": "192.168.10.3",
+                    "src_port": 3268,
+                    "dest_ip": "192.168.10.25",
+                    "dest_port": 50399,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 893258,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 148855102143496,
+                    "start_time": "2017-07-06T14:35:52.231266+0000",
+                    "src_ip": "192.168.10.3",
+                    "src_port": 3268,
+                    "dest_ip": "192.168.10.25",
+                    "dest_port": 50399,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.000448,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 6,
+                        "pkts_toclient": 5,
+                        "bytes_toserver": 498,
+                        "bytes_toclient": 6166
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 893258,
+                "data": {
+                    "flow_id": 148855102143496,
+                    "cutoff_timestamp": "2017-07-06T14:35:52.231714+0000",
+                    "total_related_alerts": 1,
+                    "unique_signatures": 1,
+                    "returned_groups": 1,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T14:35:52.231711+0000",
+                            "last_seen": "2017-07-06T14:35:52.231711+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 893258,
+                "data": {
+                    "flow_id": 148855102143496,
+                    "cutoff_timestamp": "2017-07-06T14:35:52.231714+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1247320,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1247320,
+                "data": {
+                    "alert_id": 1247320,
+                    "flow_id": 731467353665163,
+                    "timestamp": "2017-07-06T18:32:42.125846+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 2412,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2024364,
+                    "signature": "ET SCAN Possible Nmap User-Agent Observed",
+                    "severity": 1,
+                    "category": "Web Application Attack"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1247320,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 731467353665163,
+                    "start_time": "2017-07-06T18:32:42.039236+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 2412,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.08661,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 7,
+                        "pkts_toclient": 8,
+                        "bytes_toserver": 852,
+                        "bytes_toclient": 842
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1247320,
+                "data": {
+                    "flow_id": 731467353665163,
+                    "cutoff_timestamp": "2017-07-06T18:32:42.125846+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1247320,
+                "data": {
+                    "flow_id": 731467353665163,
+                    "cutoff_timestamp": "2017-07-06T18:32:42.125846+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1238867,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1238867,
+                "data": {
+                    "alert_id": 1238867,
+                    "flow_id": 319854431742660,
+                    "timestamp": "2017-07-06T18:23:13.885437+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 2096,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "signature_id": 2024364,
+                    "signature": "ET SCAN Possible Nmap User-Agent Observed",
+                    "severity": 1,
+                    "category": "Web Application Attack"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1238867,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 319854431742660,
+                    "start_time": "2017-07-06T18:23:13.729831+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 2096,
+                    "dest_ip": "192.168.10.50",
+                    "dest_port": 80,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.155606,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 7,
+                        "pkts_toclient": 8,
+                        "bytes_toserver": 770,
+                        "bytes_toclient": 1442
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1238867,
+                "data": {
+                    "flow_id": 319854431742660,
+                    "cutoff_timestamp": "2017-07-06T18:23:13.885437+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1238867,
+                "data": {
+                    "flow_id": 319854431742660,
+                    "cutoff_timestamp": "2017-07-06T18:23:13.885437+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1135431,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1135431,
+                "data": {
+                    "alert_id": 1135431,
+                    "flow_id": 1459711781752928,
+                    "timestamp": "2017-07-06T17:33:16.528250+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 54573,
+                    "dest_ip": "205.174.165.73",
+                    "dest_port": 444,
+                    "protocol": "TCP",
+                    "signature_id": 2023205,
+                    "signature": "ET MALWARE Windows dir Microsoft Windows DOS prompt command exit OUTBOUND",
+                    "severity": 1,
+                    "category": "A Network Trojan was detected"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1135431,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1459711781752928,
+                    "start_time": "2017-07-06T17:32:37.602009+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 54573,
+                    "dest_ip": "205.174.165.73",
+                    "dest_port": 444,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 38.926241,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 29,
+                        "pkts_toclient": 30,
+                        "bytes_toserver": 6648,
+                        "bytes_toclient": 2086
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1135431,
+                "data": {
+                    "flow_id": 1459711781752928,
+                    "cutoff_timestamp": "2017-07-06T17:33:16.528250+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1135431,
+                "data": {
+                    "flow_id": 1459711781752928,
+                    "cutoff_timestamp": "2017-07-06T17:33:16.528250+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 838484,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 838484,
+                "data": {
+                    "alert_id": 838484,
+                    "flow_id": 1058144634213340,
+                    "timestamp": "2017-07-06T13:22:05.554402+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 55632,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 838484,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1058144634213340,
+                    "start_time": "2017-07-06T13:21:31.442976+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 55632,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 34.111426,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 97,
+                        "pkts_toclient": 50,
+                        "bytes_toserver": 29642,
+                        "bytes_toclient": 90605
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 838484,
+                "data": {
+                    "flow_id": 1058144634213340,
+                    "cutoff_timestamp": "2017-07-06T13:22:05.554402+0000",
+                    "total_related_alerts": 47,
+                    "unique_signatures": 1,
+                    "returned_groups": 1,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 47,
+                            "first_seen": "2017-07-06T13:21:35.231090+0000",
+                            "last_seen": "2017-07-06T13:22:04.543400+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 838484,
+                "data": {
+                    "flow_id": 1058144634213340,
+                    "cutoff_timestamp": "2017-07-06T13:22:05.554402+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 877188,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 877188,
+                "data": {
+                    "alert_id": 877188,
+                    "flow_id": 46166633932164,
+                    "timestamp": "2017-07-06T14:06:48.684335+0000",
+                    "src_ip": "66.235.147.246",
+                    "src_port": 443,
+                    "dest_ip": "192.168.10.14",
+                    "dest_port": 61877,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 877188,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 46166633932164,
+                    "start_time": "2017-07-06T14:06:48.600573+0000",
+                    "src_ip": "66.235.147.246",
+                    "src_port": 443,
+                    "dest_ip": "192.168.10.14",
+                    "dest_port": 61877,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.083762,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 4,
+                        "bytes_toserver": 391,
+                        "bytes_toclient": 3313
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 877188,
+                "data": {
+                    "flow_id": 46166633932164,
+                    "cutoff_timestamp": "2017-07-06T14:06:48.684335+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 877188,
+                "data": {
+                    "flow_id": 46166633932164,
+                    "cutoff_timestamp": "2017-07-06T14:06:48.684335+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 862174,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 862174,
+                "data": {
+                    "alert_id": 862174,
+                    "flow_id": 771190407716957,
+                    "timestamp": "2017-07-06T13:42:50.315309+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36244,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 862174,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 771190407716957,
+                    "start_time": "2017-07-06T13:42:50.310628+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 36244,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.004681,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 3,
+                        "pkts_toclient": 3,
+                        "bytes_toserver": 805,
+                        "bytes_toclient": 2227
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 862174,
+                "data": {
+                    "flow_id": 771190407716957,
+                    "cutoff_timestamp": "2017-07-06T13:42:50.315309+0000",
+                    "total_related_alerts": 0,
+                    "unique_signatures": 0,
+                    "returned_groups": 0,
+                    "omitted_alerts": 0,
+                    "signature_groups": []
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 862174,
+                "data": {
+                    "flow_id": 771190407716957,
+                    "cutoff_timestamp": "2017-07-06T13:42:50.315309+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1042290,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1042290,
+                "data": {
+                    "alert_id": 1042290,
+                    "flow_id": 1434298919287934,
+                    "timestamp": "2017-07-06T16:19:01.626684+0000",
+                    "src_ip": "185.13.208.24",
+                    "src_port": 80,
+                    "dest_ip": "192.168.10.5",
+                    "dest_port": 53739,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1042290,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 1434298919287934,
+                    "start_time": "2017-07-06T16:19:01.399484+0000",
+                    "src_ip": "185.13.208.24",
+                    "src_port": 80,
+                    "dest_ip": "192.168.10.5",
+                    "dest_port": 53739,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 0.2272,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 6,
+                        "pkts_toclient": 9,
+                        "bytes_toserver": 689,
+                        "bytes_toclient": 15098
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1042290,
+                "data": {
+                    "flow_id": 1434298919287934,
+                    "cutoff_timestamp": "2017-07-06T16:19:01.626684+0000",
+                    "total_related_alerts": 1,
+                    "unique_signatures": 1,
+                    "returned_groups": 1,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T16:19:01.626492+0000",
+                            "last_seen": "2017-07-06T16:19:01.626492+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1042290,
+                "data": {
+                    "flow_id": 1434298919287934,
+                    "cutoff_timestamp": "2017-07-06T16:19:01.626684+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 850301,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 850301,
+                "data": {
+                    "alert_id": 850301,
+                    "flow_id": 947337588100621,
+                    "timestamp": "2017-07-06T13:32:22.903167+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 34278,
+                    "protocol": "TCP",
+                    "signature_id": 2200074,
+                    "signature": "SURICATA TCPv4 invalid checksum",
+                    "severity": 3,
+                    "category": "Generic Protocol Command Decode"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 850301,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 947337588100621,
+                    "start_time": "2017-07-06T13:32:19.286105+0000",
+                    "src_ip": "192.168.10.50",
+                    "src_port": 80,
+                    "dest_ip": "172.16.0.1",
+                    "dest_port": 34278,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 3.617062,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 5,
+                        "pkts_toclient": 4,
+                        "bytes_toserver": 1306,
+                        "bytes_toclient": 3908
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 850301,
+                "data": {
+                    "flow_id": 947337588100621,
+                    "cutoff_timestamp": "2017-07-06T13:32:22.903167+0000",
+                    "total_related_alerts": 1,
+                    "unique_signatures": 1,
+                    "returned_groups": 1,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2200074,
+                            "signature": "SURICATA TCPv4 invalid checksum",
+                            "category": "Generic Protocol Command Decode",
+                            "severity": 3,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T13:32:21.878308+0000",
+                            "last_seen": "2017-07-06T13:32:21.878308+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 850301,
+                "data": {
+                    "flow_id": 947337588100621,
+                    "cutoff_timestamp": "2017-07-06T13:32:22.903167+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    },
+    {
+        "alert_id": 1145179,
+        "context": {
+            "alert": {
+                "status": "success",
+                "alert_id": 1145179,
+                "data": {
+                    "alert_id": 1145179,
+                    "flow_id": 289748601399806,
+                    "timestamp": "2017-07-06T17:34:18.508422+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 54119,
+                    "dest_ip": "205.174.165.73",
+                    "dest_port": 444,
+                    "protocol": "TCP",
+                    "signature_id": 2023207,
+                    "signature": "ET MALWARE Windows Microsoft Windows DOS prompt command Error not recognized",
+                    "severity": 1,
+                    "category": "A Network Trojan was detected"
+                }
+            },
+            "flow": {
+                "status": "success",
+                "alert_id": 1145179,
+                "mode": "as_of_alert",
+                "data": {
+                    "flow_id": 289748601399806,
+                    "start_time": "2017-07-06T17:28:33.132998+0000",
+                    "src_ip": "192.168.10.8",
+                    "src_port": 54119,
+                    "dest_ip": "205.174.165.73",
+                    "dest_port": 444,
+                    "protocol": "TCP",
+                    "elapsed_seconds": 345.375424,
+                    "context_source": "alert_snapshot",
+                    "snapshot": {
+                        "pkts_toserver": 13295,
+                        "pkts_toclient": 13297,
+                        "bytes_toserver": 7520659,
+                        "bytes_toclient": 798088
+                    }
+                }
+            },
+            "related_alerts": {
+                "status": "success",
+                "alert_id": 1145179,
+                "data": {
+                    "flow_id": 289748601399806,
+                    "cutoff_timestamp": "2017-07-06T17:34:18.508422+0000",
+                    "total_related_alerts": 11433,
+                    "unique_signatures": 4,
+                    "returned_groups": 4,
+                    "omitted_alerts": 0,
+                    "signature_groups": [
+                        {
+                            "signature_id": 2023207,
+                            "signature": "ET MALWARE Windows Microsoft Windows DOS prompt command Error not recognized",
+                            "category": "A Network Trojan was detected",
+                            "severity": 1,
+                            "alert_count": 11430,
+                            "first_seen": "2017-07-06T17:28:51.519745+0000",
+                            "last_seen": "2017-07-06T17:34:18.475131+0000"
+                        },
+                        {
+                            "signature_id": 2023205,
+                            "signature": "ET MALWARE Windows dir Microsoft Windows DOS prompt command exit OUTBOUND",
+                            "category": "A Network Trojan was detected",
+                            "severity": 1,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T17:28:51.519745+0000",
+                            "last_seen": "2017-07-06T17:28:51.519745+0000"
+                        },
+                        {
+                            "signature_id": 2034945,
+                            "signature": "ET MALWARE Win32/Suspected Reverse Shell Connection",
+                            "category": "A Network Trojan was detected",
+                            "severity": 1,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T17:28:51.519745+0000",
+                            "last_seen": "2017-07-06T17:28:51.519745+0000"
+                        },
+                        {
+                            "signature_id": 2102123,
+                            "signature": "GPL EXPLOIT Microsoft cmd.exe banner",
+                            "category": "Successful Administrator Privilege Gain",
+                            "severity": 1,
+                            "alert_count": 1,
+                            "first_seen": "2017-07-06T17:28:51.519745+0000",
+                            "last_seen": "2017-07-06T17:28:51.519745+0000"
+                        }
+                    ]
+                }
+            },
+            "application": {
+                "status": "success",
+                "alert_id": 1145179,
+                "data": {
+                    "flow_id": 289748601399806,
+                    "cutoff_timestamp": "2017-07-06T17:34:18.508422+0000",
+                    "http": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "dns": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "tls": {
+                        "total_events": 0,
+                        "returned_events": 0,
+                        "omitted_events": 0,
+                        "events": []
+                    },
+                    "has_application_context": false
+                }
+            }
+        },
+        "temporal_violations": []
+    }
+]
