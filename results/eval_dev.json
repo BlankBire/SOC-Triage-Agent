@@ -1,0 +1,114 @@
+{
+  "split": "dev",
+  "n": 64,
+  "n_pos": 32,
+  "methods": {
+    "B0 severity<=1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 32,
+      "tn": 32,
+      "flagged_by_type": {
+        "BENIGN": "0/32",
+        "DoS GoldenEye": "0/8",
+        "DoS Hulk": "0/8",
+        "DoS Slowhttptest": "0/8",
+        "FTP-Patator": "0/8"
+      }
+    },
+    "B0 severity<=2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.1562,
+      "tp": 0,
+      "fp": 5,
+      "fn": 32,
+      "tn": 27,
+      "flagged_by_type": {
+        "BENIGN": "5/32",
+        "DoS GoldenEye": "0/8",
+        "DoS Hulk": "0/8",
+        "DoS Slowhttptest": "0/8",
+        "FTP-Patator": "0/8"
+      }
+    },
+    "B0 severity<=3": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "fpr": 1.0,
+      "tp": 32,
+      "fp": 32,
+      "fn": 0,
+      "tn": 0,
+      "flagged_by_type": {
+        "BENIGN": "32/32",
+        "DoS GoldenEye": "8/8",
+        "DoS Hulk": "8/8",
+        "DoS Slowhttptest": "8/8",
+        "FTP-Patator": "8/8"
+      }
+    },
+    "Agent dev64": {
+      "precision": 0.9118,
+      "recall": 0.9688,
+      "f1": 0.9394,
+      "fpr": 0.0938,
+      "tp": 31,
+      "fp": 3,
+      "fn": 1,
+      "tn": 29,
+      "flagged_by_type": {
+        "BENIGN": "3/32",
+        "DoS GoldenEye": "7/8",
+        "DoS Hulk": "8/8",
+        "DoS Slowhttptest": "8/8",
+        "FTP-Patator": "8/8"
+      }
+    }
+  },
+  "agent_mean": {
+    "precision": 0.9118,
+    "recall": 0.9688,
+    "f1": 0.9394,
+    "fpr": 0.0938
+  },
+  "agent_std": {
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "fpr": null
+  },
+  "stability": {
+    "all_runs_agree": 64,
+    "n": 64,
+    "votes_for_1_by_label": {
+      "0": {
+        "0": 29,
+        "1": 3
+      },
+      "1": {
+        "0": 1,
+        "1": 31
+      }
+    }
+  },
+  "operations": {
+    "dev64": {
+      "valid_json_rate": 1.0,
+      "api_errors": 0,
+      "retried": 0,
+      "mean_latency_s": 11.09,
+      "mean_tool_calls": 2.45,
+      "mean_output_tokens": 761.84,
+      "mean_input_tokens_all": 7965.83,
+      "cost_usd": 0.0476
+    }
+  },
+  "n_alerts_wrong_in_any_run": 4
+}

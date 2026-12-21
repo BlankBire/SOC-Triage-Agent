@@ -1,0 +1,75 @@
+{
+  "n": 402,
+  "agent": "majority of run1,run2,run3",
+  "b0": "severity<=3",
+  "by_group": {
+    "Tên miền / DNS (ET)": {
+      "benign_n": 27,
+      "benign_wrong": 18,
+      "benign_unstable": 2,
+      "benign_wrong_anon": 20
+    },
+    "Kerberos weak encryption": {
+      "benign_n": 22,
+      "benign_wrong": 9,
+      "benign_unstable": 9,
+      "benign_wrong_anon": 2
+    },
+    "SURICATA STREAM": {
+      "benign_n": 111,
+      "benign_wrong": 8,
+      "benign_unstable": 12,
+      "benign_wrong_anon": 13,
+      "attack_n": 148,
+      "attack_wrong": 2,
+      "attack_unstable": 7,
+      "attack_wrong_anon": 0
+    },
+    "SURICATA Applayer/HTTP": {
+      "benign_n": 26,
+      "benign_wrong": 3,
+      "benign_unstable": 4,
+      "benign_wrong_anon": 3,
+      "attack_n": 50,
+      "attack_wrong": 0,
+      "attack_unstable": 1,
+      "attack_wrong_anon": 0
+    },
+    "TLS handshake failure": {
+      "benign_n": 8,
+      "benign_wrong": 3,
+      "benign_unstable": 2,
+      "benign_wrong_anon": 4
+    },
+    "ET INFO khác": {
+      "benign_n": 7,
+      "benign_wrong": 0,
+      "benign_unstable": 0,
+      "benign_wrong_anon": 2
+    },
+    "Exploit (Heartbleed)": {
+      "attack_n": 3,
+      "attack_wrong": 0,
+      "attack_unstable": 0,
+      "attack_wrong_anon": 0
+    }
+  },
+  "fp_total": 41,
+  "fp_infra_ports": 27,
+  "fp_by_votes": {
+    "3": 30,
+    "2": 11
+  },
+  "vs_b0": {
+    "b0_wrong_agent_right": 160,
+    "agent_wrong_b0_right": 2,
+    "both_wrong": 41
+  },
+  "anon_vs_original": {
+    "agree_with_majority": 373,
+    "fp_both": 29,
+    "fp_only_original": 12,
+    "fp_only_anon": 15,
+    "fn_anon": 0
+  }
+}

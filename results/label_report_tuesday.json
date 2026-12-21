@@ -1,0 +1,79 @@
+{
+  "n_alerts": 5939,
+  "tz_hours": -3,
+  "tol_s": 120,
+  "day": "tuesday",
+  "windows": {
+    "FTP-Patator": {
+      "page_utc": [
+        "2017-07-04T12:20:00+00:00",
+        "2017-07-04T13:20:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-04T12:17:00+00:00",
+        "2017-07-04T13:31:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-04T12:17:00+00:00",
+        "2017-07-04T13:31:00+00:00"
+      ]
+    },
+    "SSH-Patator": {
+      "page_utc": [
+        "2017-07-04T17:00:00+00:00",
+        "2017-07-04T18:00:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-04T17:09:00+00:00",
+        "2017-07-04T18:12:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-04T17:00:00+00:00",
+        "2017-07-04T18:12:00+00:00"
+      ]
+    }
+  },
+  "label_counts_all": {
+    "BENIGN": 5746,
+    "FTP-Patator": 193
+  },
+  "n_matched": 5697,
+  "match_rate": 0.9593,
+  "label_counts_matched": {
+    "BENIGN": 5504,
+    "FTP-Patator": 193
+  },
+  "ip_time_label_vs_flow_label": {
+    "BENIGN | flow=BENIGN": 5504,
+    "FTP-Patator | flow=BENIGN": 127,
+    "FTP-Patator | flow=FTP-Patator": 66
+  },
+  "unmatched_by_proto": {
+    "UDP": 242
+  },
+  "unmatched_by_signature": {
+    "SURICATA UDPv6 invalid checksum": 240,
+    "SURICATA FRAG IPv4 Fragmentation overlap": 2
+  },
+  "unmatched_ipv6": 240,
+  "severity_by_label_matched": {
+    "BENIGN": {
+      "1": 17,
+      "2": 627,
+      "3": 4860
+    },
+    "FTP-Patator": {
+      "3": 193
+    }
+  }
+}

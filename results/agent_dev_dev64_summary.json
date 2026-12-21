@@ -1,0 +1,31 @@
+{
+  "file": "results/agent_dev_dev64.jsonl",
+  "n": 64,
+  "valid_rate": 1.0,
+  "retried": 0,
+  "tokens_total": {
+    "input": 452,
+    "output": 48758,
+    "cache_write": 157628,
+    "cache_read": 351733,
+    "calls": 162
+  },
+  "tokens_per_alert": {
+    "input": 7.1,
+    "output": 761.8,
+    "cache_write": 2462.9,
+    "cache_read": 5495.8,
+    "calls": 2.5
+  },
+  "cost_usd_total": 0.0476,
+  "cost_usd_per_alert": 0.000744,
+  "mean_latency_s": 11.09,
+  "mean_tool_calls": 2.45,
+  "dev_accuracy": 0.9375,
+  "dev_confusion": {
+    "label=0_pred=0": 29,
+    "label=0_pred=1": 3,
+    "label=1_pred=0": 1,
+    "label=1_pred=1": 31
+  }
+}

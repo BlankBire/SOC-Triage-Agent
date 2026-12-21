@@ -1,0 +1,24 @@
+{
+  "file": "results/agent_test_run3.jsonl",
+  "n": 402,
+  "valid_rate": 1.0,
+  "retried": 0,
+  "tokens_total": {
+    "input": 2936,
+    "output": 329006,
+    "cache_write": 768725,
+    "cache_read": 2658673,
+    "calls": 1066
+  },
+  "tokens_per_alert": {
+    "input": 7.3,
+    "output": 818.4,
+    "cache_write": 1912.3,
+    "cache_read": 6613.6,
+    "calls": 2.7
+  },
+  "cost_usd_total": 0.2875,
+  "cost_usd_per_alert": 0.000715,
+  "mean_latency_s": 18.34,
+  "mean_tool_calls": 2.59
+}

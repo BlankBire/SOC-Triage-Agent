@@ -1,0 +1,62 @@
+{
+  "split": "natural",
+  "n": 23542,
+  "n_pos": 12772,
+  "thresholds": {
+    "severity<=1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.002,
+      "tp": 0,
+      "fp": 22,
+      "fn": 12772,
+      "tn": 10748,
+      "flagged_rate_by_type": {
+        "BENIGN": "22/10770",
+        "DoS GoldenEye": "0/717",
+        "DoS Hulk": "0/10863",
+        "DoS Slowhttptest": "0/995",
+        "FTP-Patator": "0/193",
+        "Heartbleed": "0/4"
+      }
+    },
+    "severity<=2": {
+      "precision": 0.0012,
+      "recall": 0.0002,
+      "f1": 0.0003,
+      "fpr": 0.1525,
+      "tp": 2,
+      "fp": 1642,
+      "fn": 12770,
+      "tn": 9128,
+      "flagged_rate_by_type": {
+        "BENIGN": "1642/10770",
+        "DoS GoldenEye": "0/717",
+        "DoS Hulk": "0/10863",
+        "DoS Slowhttptest": "0/995",
+        "FTP-Patator": "0/193",
+        "Heartbleed": "2/4"
+      }
+    },
+    "severity<=3": {
+      "precision": 0.5425,
+      "recall": 1.0,
+      "f1": 0.7034,
+      "fpr": 1.0,
+      "tp": 12772,
+      "fp": 10770,
+      "fn": 0,
+      "tn": 0,
+      "flagged_rate_by_type": {
+        "BENIGN": "10770/10770",
+        "DoS GoldenEye": "717/717",
+        "DoS Hulk": "10863/10863",
+        "DoS Slowhttptest": "995/995",
+        "FTP-Patator": "193/193",
+        "Heartbleed": "4/4"
+      }
+    }
+  },
+  "best_by_f1": "severity<=3"
+}

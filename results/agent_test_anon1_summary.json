@@ -1,0 +1,24 @@
+{
+  "file": "results/agent_test_anon1.jsonl",
+  "n": 402,
+  "valid_rate": 1.0,
+  "retried": 0,
+  "tokens_total": {
+    "input": 2908,
+    "output": 324102,
+    "cache_write": 1043264,
+    "cache_read": 2329690,
+    "calls": 1052
+  },
+  "tokens_per_alert": {
+    "input": 7.2,
+    "output": 806.2,
+    "cache_write": 2595.2,
+    "cache_read": 5795.2,
+    "calls": 2.6
+  },
+  "cost_usd_total": 0.316,
+  "cost_usd_per_alert": 0.000786,
+  "mean_latency_s": 13.6,
+  "mean_tool_calls": 2.57
+}

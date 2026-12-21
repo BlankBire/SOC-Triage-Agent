@@ -1,0 +1,156 @@
+{
+  "n_alerts": 17993,
+  "tz_hours": -3,
+  "tol_s": 120,
+  "day": "wednesday",
+  "windows": {
+    "DoS slowloris": {
+      "page_utc": [
+        "2017-07-05T12:47:00+00:00",
+        "2017-07-05T13:10:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-05T12:48:00+00:00",
+        "2017-07-05T13:12:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 6,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-05T12:47:00+00:00",
+        "2017-07-05T13:12:00+00:00"
+      ]
+    },
+    "DoS Slowhttptest": {
+      "page_utc": [
+        "2017-07-05T13:14:00+00:00",
+        "2017-07-05T13:35:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-05T13:15:00+00:00",
+        "2017-07-05T13:38:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-05T13:14:00+00:00",
+        "2017-07-05T13:38:00+00:00"
+      ]
+    },
+    "DoS Hulk": {
+      "page_utc": [
+        "2017-07-05T13:43:00+00:00",
+        "2017-07-05T14:00:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-05T13:43:00+00:00",
+        "2017-07-05T14:08:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-05T13:43:00+00:00",
+        "2017-07-05T14:08:00+00:00"
+      ]
+    },
+    "DoS GoldenEye": {
+      "page_utc": [
+        "2017-07-05T14:10:00+00:00",
+        "2017-07-05T14:23:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-05T14:10:00+00:00",
+        "2017-07-05T14:20:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.50"
+      ],
+      "used_utc": [
+        "2017-07-05T14:10:00+00:00",
+        "2017-07-05T14:23:00+00:00"
+      ]
+    },
+    "Heartbleed": {
+      "page_utc": [
+        "2017-07-05T18:12:00+00:00",
+        "2017-07-05T18:32:00+00:00"
+      ],
+      "csv_labelled_flows_utc": [
+        "2017-07-05T18:12:00+00:00",
+        "2017-07-05T18:33:00+00:00"
+      ],
+      "csv_outlier_flows_dropped": 0,
+      "pair": [
+        "172.16.0.1",
+        "192.168.10.51"
+      ],
+      "used_utc": [
+        "2017-07-05T18:12:00+00:00",
+        "2017-07-05T18:33:00+00:00"
+      ]
+    }
+  },
+  "label_counts_all": {
+    "BENIGN": 5414,
+    "DoS Slowhttptest": 995,
+    "DoS Hulk": 10863,
+    "DoS GoldenEye": 717,
+    "Heartbleed": 4
+  },
+  "n_matched": 17845,
+  "match_rate": 0.9918,
+  "label_counts_matched": {
+    "BENIGN": 5266,
+    "DoS Slowhttptest": 995,
+    "DoS Hulk": 10863,
+    "DoS GoldenEye": 717,
+    "Heartbleed": 4
+  },
+  "ip_time_label_vs_flow_label": {
+    "DoS Hulk | flow=DoS Hulk": 10218,
+    "BENIGN | flow=BENIGN": 5266,
+    "DoS GoldenEye | flow=DoS GoldenEye": 717,
+    "DoS Hulk | flow=BENIGN": 645,
+    "DoS Slowhttptest | flow=DoS Slowhttptest": 563,
+    "DoS Slowhttptest | flow=BENIGN": 432,
+    "Heartbleed | flow=Heartbleed": 4
+  },
+  "unmatched_by_proto": {
+    "UDP": 148
+  },
+  "unmatched_by_signature": {
+    "SURICATA UDPv6 invalid checksum": 147,
+    "SURICATA FRAG IPv4 Fragmentation overlap": 1
+  },
+  "unmatched_ipv6": 147,
+  "severity_by_label_matched": {
+    "BENIGN": {
+      "1": 5,
+      "2": 993,
+      "3": 4268
+    },
+    "DoS GoldenEye": {
+      "3": 717
+    },
+    "DoS Hulk": {
+      "3": 10863
+    },
+    "DoS Slowhttptest": {
+      "3": 995
+    },
+    "Heartbleed": {
+      "2": 2,
+      "3": 2
+    }
+  }
+}

@@ -1,0 +1,3 @@
+anthropic>=1.0
+jsonschema>=4.0
+matplotlib>=3.7   # chỉ cho src/plots.py
