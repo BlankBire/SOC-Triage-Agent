@@ -1,0 +1,191 @@
+{
+  "split": "test",
+  "n": 402,
+  "n_pos": 201,
+  "methods": {
+    "B0 severity<=1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "fpr": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 201,
+      "tn": 201,
+      "flagged_by_type": {
+        "BENIGN": "0/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "0/3"
+      }
+    },
+    "B0 severity<=2": {
+      "precision": 0.0714,
+      "recall": 0.01,
+      "f1": 0.0175,
+      "fpr": 0.1294,
+      "tp": 2,
+      "fp": 26,
+      "fn": 199,
+      "tn": 175,
+      "flagged_by_type": {
+        "BENIGN": "26/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "2/3"
+      }
+    },
+    "B0 severity<=3": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "fpr": 1.0,
+      "tp": 201,
+      "fp": 201,
+      "fn": 0,
+      "tn": 0,
+      "flagged_by_type": {
+        "BENIGN": "201/201",
+        "DoS GoldenEye": "50/50",
+        "DoS Hulk": "50/50",
+        "DoS Slowhttptest": "50/50",
+        "FTP-Patator": "48/48",
+        "Heartbleed": "3/3"
+      }
+    },
+    "Agent notool1": {
+      "precision": 1.0,
+      "recall": 0.0149,
+      "f1": 0.0294,
+      "fpr": 0.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 198,
+      "tn": 201,
+      "flagged_by_type": {
+        "BENIGN": "0/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "3/3"
+      }
+    },
+    "Agent notool2": {
+      "precision": 1.0,
+      "recall": 0.0149,
+      "f1": 0.0294,
+      "fpr": 0.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 198,
+      "tn": 201,
+      "flagged_by_type": {
+        "BENIGN": "0/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "3/3"
+      }
+    },
+    "Agent notool3": {
+      "precision": 1.0,
+      "recall": 0.0149,
+      "f1": 0.0294,
+      "fpr": 0.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 198,
+      "tn": 201,
+      "flagged_by_type": {
+        "BENIGN": "0/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "3/3"
+      }
+    },
+    "Agent (đa số phiếu)": {
+      "precision": 1.0,
+      "recall": 0.0149,
+      "f1": 0.0294,
+      "fpr": 0.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 198,
+      "tn": 201,
+      "flagged_by_type": {
+        "BENIGN": "0/201",
+        "DoS GoldenEye": "0/50",
+        "DoS Hulk": "0/50",
+        "DoS Slowhttptest": "0/50",
+        "FTP-Patator": "0/48",
+        "Heartbleed": "3/3"
+      }
+    }
+  },
+  "agent_mean": {
+    "precision": 1.0,
+    "recall": 0.0149,
+    "f1": 0.0294,
+    "fpr": 0.0
+  },
+  "agent_std": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "fpr": 0.0
+  },
+  "stability": {
+    "all_runs_agree": 402,
+    "n": 402,
+    "votes_for_1_by_label": {
+      "0": {
+        "0": 201
+      },
+      "1": {
+        "0": 198,
+        "3": 3
+      }
+    }
+  },
+  "operations": {
+    "notool1": {
+      "valid_json_rate": 1.0,
+      "api_errors": 0,
+      "retried": 0,
+      "mean_latency_s": 2.14,
+      "mean_tool_calls": 0,
+      "mean_output_tokens": 215.89,
+      "mean_input_tokens_all": 1053.11,
+      "cost_usd": 0.0561
+    },
+    "notool2": {
+      "valid_json_rate": 1.0,
+      "api_errors": 0,
+      "retried": 0,
+      "mean_latency_s": 1.99,
+      "mean_tool_calls": 0,
+      "mean_output_tokens": 214.71,
+      "mean_input_tokens_all": 1053.11,
+      "cost_usd": 0.0559
+    },
+    "notool3": {
+      "valid_json_rate": 1.0,
+      "api_errors": 0,
+      "retried": 0,
+      "mean_latency_s": 2.05,
+      "mean_tool_calls": 0,
+      "mean_output_tokens": 216.64,
+      "mean_input_tokens_all": 1053.11,
+      "cost_usd": 0.0562
+    }
+  },
+  "n_alerts_wrong_in_any_run": 198
+}

@@ -1,0 +1,24 @@
+{
+  "file": "results/agent_test_notool3.jsonl",
+  "n": 402,
+  "valid_rate": 1.0,
+  "retried": 0,
+  "tokens_total": {
+    "input": 92906,
+    "output": 87091,
+    "cache_write": 822,
+    "cache_read": 329622,
+    "calls": 402
+  },
+  "tokens_per_alert": {
+    "input": 231.1,
+    "output": 216.6,
+    "cache_write": 2.0,
+    "cache_read": 820.0,
+    "calls": 1.0
+  },
+  "cost_usd_total": 0.0562,
+  "cost_usd_per_alert": 0.00014,
+  "mean_latency_s": 2.05,
+  "mean_tool_calls": 0.0
+}
